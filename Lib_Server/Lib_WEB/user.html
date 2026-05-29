@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./scss/style.css">
+</head>
+<body>
+    <header>
+        <div class = "container">
+            <div class = "header-wrap flex">
+                <a href="#section-1-wrap" id="logo-img"></a>
+                <nav>
+                    <ul class="header-menu flex">
+                        <li><a class = "header-option" id="header-option-sect-2" href="#section-2-wrap">BOOKS</a></li>
+                        <li><a class = "header-option" id="header-option-sect-3" href="#section-5-wrap">STATISTIC</a></li>
+                        <li><button class="btn-theme"></button></li>
+                        <li><button class="btn-logout"></button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class = "container">
+            <section>
+                <div id = "section-1-wrap">
+                    <div class="crystals">
+                        <img src="./images/Group 35.png" id = "section-1-crystal-bottom">
+                        <img src="./images/Group 36.png" id = "section-1-crystal-top">
+                    </div>
+                    <h1 class = "sectoin-title">CHORNOBLIB</h1>
+                    <p class = "sect1-paragraph">Welcome to ChornobLib, a unified digital archive that brings together unique historical<br>
+                        documents, scientific research, and firsthand accounts of the disaster. Our mission is to<br>
+                        preserve the truth and provide open access to verified facts about the Exclusion Zone. Explore<br>
+                        the history that changed the world and contribute to preserving our shared heritage.</p>
+                </div>
+            </section>
+            <section>
+                <div id = "section-2-wrap">
+                    <h2 class = "sectoin-title">BOOK CONTROL</h2>
+                    <div class = "filtr flex">
+                        <input type = "text" placeholder = "Search" id = "book-search" class = "search">
+                        <div class = "sort-menu flex">
+                            <button class = "sort-option book selected">Name</button>
+                            <button class = "sort-option book">Author</button>
+                            <button class = "sort-option book">Quantity</button>
+                        </div>
+                    </div>
+                    <div class = "obj-menu flex">
+                        <button id = "book-swipe-left" class = "swipe"></button>
+                        <div class = "book-menu flex">
+                        </div>
+                        <button id = "book-swipe-right" class = "swipe"></button>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div id = "section-5-wrap">
+                    <h2 class = "sectoin-title">SYSTEM STATISTIC</h2>
+                    <div class = "statistic flex">
+                        <div class="statistic-section flex">
+                            <h3 class = "sect-5-pretitle">TOP_5_MOST_RAMTED_BOOKS</h3>
+                            <div class="stat-collumn flex" id = "stat-collumn-book">
+                                <div class = "graduated flex">
+                                    <p class = "score"><span>100 rents</span></p>
+                                    <p>Book name</p>
+                                    <div class = "progress flex">
+                                        <div class = "full-progress"><div class="progress-bar"></div></div>
+                                        <p class="percents">100%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="statistic-section flex">
+                            <h3 class = "sect-5-pretitle">TOP_5_ACTIVE USERS</h3>
+                            <div class="stat-collumn flex" id = "stat-collumn-user">
+                                <div class = "graduated flex">
+                                    <p class = "score"><span>100 rents</span></p>
+                                    <p>Book name</p>
+                                    <div class = "progress flex">
+                                        <div class = "full-progress"><div class="progress-bar"></div></div>
+                                        <p class="percents">100%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class = "container">
+            <div class="footer-wrap flex">
+                <h2 class = "sectoin-title">COMING SOON</h2>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src = "js/app-user.js"></script>
+</body>
+</html>

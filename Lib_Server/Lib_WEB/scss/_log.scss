@@ -1,0 +1,223 @@
+#particles-canvas { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100vw; 
+    height: 100vh; 
+    z-index: -2; 
+    pointer-events: none;
+    background-color: var(--second);
+    &::-webkit-scrollbar { 
+        width: 8px; 
+        height: 8px; }
+    &::-webkit-scrollbar-track { 
+        background: rgba(0, 0, 0, 0.3); 
+        border-radius: 10px; }
+    &::-webkit-scrollbar-thumb { 
+        background: rgba(0, 102, 255, 0.4); 
+        border-radius: 10px; 
+    }
+}
+.log-wrapper{
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.log-choosing{
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    width: 35vw;
+    height: 70vh;
+    border: none;
+    background-color: transparent;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        
+        background: var(--main); 
+        
+        clip-path: polygon(
+            0 34px,                              
+            34px 0,                               
+            calc(100% - 34px) 0,                    
+            100% 34px,                              
+            100% calc(100% - 34px),           
+            calc(100% - 34px) 100%,                
+            34px 100%,                             
+            0 calc(100% - 34px),                  
+            0 34px,
+
+            2px 35px,                            
+            2px calc(100% - 35px),
+            35px calc(100% - 2px), 
+            calc(100% - 35px) calc(100% - 2px),  
+            calc(100% - 2px) calc(100% - 35px),  
+            calc(100% - 2px) 35px,  
+            calc(100% - 35px) 2px,                  
+            35px 2px,                               
+            2px 35px
+        );
+
+        pointer-events: none;
+
+    }
+
+}
+.seporator{
+    width: 200px;
+    border: solid 2px var(--main);
+}
+
+#sign-btn{
+    width: 370px;
+    height: 90px;
+    font-family: "Saira Stencil", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    position: relative;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: var(--main);
+        
+        
+        clip-path: polygon(
+        0 34px, 34px 0, 100% 0, 100% 0, 100% calc(100% - 34px), calc(100% - 34px) 100%, 0 100%, 0 0,
+        );
+
+        pointer-events: none;
+
+    }
+    span{
+        position: relative;
+        color: var(--second);
+    }
+}
+#login-btn{
+    width: 370px;
+    height: 90px;
+    font-family: "Saira Stencil", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    position: relative;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: var(--main);
+        
+        
+        clip-path: polygon(
+            0 34px,                              
+            34px 0,                               
+            100% 0,                                                 
+            100% calc(100% - 34px),           
+            calc(100% - 34px) 100%,                
+            0 100%,                             
+            0 34px,
+
+            2px 35px,                            
+            2px calc(100% - 2px),
+            calc(100% - 35px) calc(100% - 2px),  
+            calc(100% - 2px) calc(100% - 35px),  
+            calc(100% - 2px) 2px,                   
+            35px 2px,                               
+            2px 35px
+        );
+
+        pointer-events: none;
+
+    }
+    span{
+        position: relative;
+        color: var(--main);
+    }
+}
+
+.reg-el{
+    flex-direction: column;
+    gap: 10px;
+    p{
+        font-family: "Saira Stencil", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--main);
+        text-shadow: 0 0 10px var(--main);
+    }
+}
+.sign-choosing{
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 35vw;
+    height: 75vh;
+    border: none;
+    background-color: transparent;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        
+        background: var(--main); 
+        
+        clip-path: polygon(
+            0 34px,                              
+            34px 0,                               
+            calc(100% - 34px) 0,                    
+            100% 34px,                              
+            100% calc(100% - 34px),           
+            calc(100% - 34px) 100%,                
+            34px 100%,                             
+            0 calc(100% - 34px),                  
+            0 34px,
+
+            2px 35px,                            
+            2px calc(100% - 35px),
+            35px calc(100% - 2px), 
+            calc(100% - 35px) calc(100% - 2px),  
+            calc(100% - 2px) calc(100% - 35px),  
+            calc(100% - 2px) 35px,  
+            calc(100% - 35px) 2px,                  
+            35px 2px,                               
+            2px 35px
+        );
+
+        pointer-events: none;
+
+    }
+
+}
+.search-sign{
+    border: none;
+    background-color: var(--main);
+    color: var(--second);
+    transition: all 0.3s ease;
+    &:focus {
+        outline: none;
+        box-shadow: 0 0 10px var(--main),0 0 10px var(--main); 
+    }
+}

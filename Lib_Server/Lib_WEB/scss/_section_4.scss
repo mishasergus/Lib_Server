@@ -1,0 +1,146 @@
+#section-4-wrap{
+    height: 100vh;
+    background-color: var(--dark);
+    h2{
+        color: var(--main);
+        text-shadow: 0 0 10px var(--main);
+    }
+}
+.section-4-content{
+    margin-top: 22px;
+    margin-left: 43px;
+}
+.status-terminal{
+    position: relative;
+    border: none;
+    width: 906px;
+    height: 462px;
+
+    
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        
+        background: var(--main); 
+        
+        clip-path: polygon(
+        0 0, 100% 0, 100% 0, 100% calc(100% - 68px), calc(100% - 68px) 100%, 0 100%, 0 0,
+        98px 0px, 98px 2px, 2px 2px, 2px calc(100% - 2px), calc(100% - 70px) calc(100% - 2px), calc(100% - 2px) calc(100% - 70px), calc(100% - 2px) 2px, 477px 2px,477px 0px
+        );
+
+        pointer-events: none;
+        z-index: 1;
+    }
+    h3{
+        font-family: "Saira Stencil", sans-serif;
+        font-size: 40px;
+        color: var(--second);
+        position: absolute;
+        top: -34px;
+        left: 110px;
+        text-shadow: 0 0 10px var(--second);
+    }
+    
+}
+.light{
+    height: 5px;
+    width: 5px;
+    border-radius: 50px;
+    position: absolute;
+    background-color: var(--main);
+    transition: box-shadow 0.2s ease;
+}
+
+.section-4-content{
+    gap: 79px;
+}
+.rental-content{
+    flex-direction: column;
+    gap: 40px;
+}
+.rental-input-sect{
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+    position: relative;
+    width: 338px;
+    height: 332px;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        
+        background: var(--main); 
+        
+        clip-path: polygon(
+        0 0, 100% 0, 100% 0, 100% calc(100% - 34px), calc(100% - 34px) 100%, 0 100%, 0 0,
+        2px 2px, 2px calc(100% - 2px), calc(100% - 36px) calc(100% - 2px), calc(100% - 2px) calc(100% - 36px), calc(100% - 2px) 2px, 2px 2px
+        );
+
+        pointer-events: none;
+        z-index: 1;
+    }
+}
+.input-sectoin{
+    flex-direction: column;
+    gap: 10px;
+    font-family: "Anta", sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--main);
+}
+.rental-input{
+    background-color: transparent;
+    border: 1px solid var(--main);
+    width: 237px;
+    height: 40px;
+    padding: 8px;
+    color: var(--main);
+    font-family: "Anta", sans-serif;
+    font-size: 20px;
+    transition: transform 0.3s ease, transform 0.3s ease, text-shadow 0.3s ease, box-shadow 0.3s ease, font-weight 0.3s ease;
+    &:focus {
+        outline: none;
+        border: 1px solid var(--second);
+        box-shadow: 0 0 8px var(--second),0 0 8px var(--second); 
+    }
+}
+#rental-btn{
+    width: 440px;
+    height: 90px;
+    font-family: "Saira Stencil", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--second);
+    background-color: transparent;
+    border: none;
+    position: relative;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        
+        background: var(--main); 
+        
+        clip-path: polygon(
+        0 34px, 34px 0, 100% 0, 100% 0, 100% calc(100% - 34px), calc(100% - 34px) 100%, 0 100%, 0 0,
+        );
+
+        pointer-events: none;
+
+    }
+    span{
+        position: relative;
+    }
+}
+

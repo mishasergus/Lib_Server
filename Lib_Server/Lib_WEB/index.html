@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./scss/style.css">
+</head>
+<body>
+    <header>
+        <div class = "container">
+            <div class = "header-wrap flex">
+                <a href="#section-1-wrap" id="logo-img"></a>
+                <nav>
+                    <ul class="header-menu flex">
+                        <li><a class = "header-option" id="header-option-sect-2" href="#section-2-wrap">BOOKS</a></li>
+                        <li><a class = "header-option" id="header-option-sect-3" href="#section-3-wrap">USERS</a></li>
+                        <li><a class = "header-option" id="header-option-sect-4" href="#section-4-wrap">RENT</a></li>
+                        <li><a class = "header-option" id="header-option-sect-5" href="#section-5-wrap">STATISTIC</a></li>
+                        <li><a class = "header-option" id="header-option-sect-6" href="#section-6-wrap">ORDERS</a></li>
+                        <li><button class="btn-theme"></button></li>
+                        <li><button class="btn-logout"></button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class = "container">
+            <section>
+                <div id = "section-1-wrap">
+                    <div class="crystals">
+                        <img src="./images/Group 35.png" id = "section-1-crystal-bottom">
+                        <img src="./images/Group 36.png" id = "section-1-crystal-top">
+                    </div>
+                    <h1 class = "sectoin-title">CHORNOBLIB</h1>
+                    <p class = "sect1-paragraph">Welcome to ChornobLib, a unified digital archive that brings together unique historical<br>
+                        documents, scientific research, and firsthand accounts of the disaster. Our mission is to<br>
+                        preserve the truth and provide open access to verified facts about the Exclusion Zone. Explore<br>
+                        the history that changed the world and contribute to preserving our shared heritage.</p>
+                </div>
+            </section>
+            <section>
+                <div id = "section-2-wrap">
+                    <h2 class = "sectoin-title">BOOK CONTROL</h2>
+                    <div class = "filtr flex">
+                        <input type = "text" placeholder = "Search" id = "book-search" class = "search">
+                        <div class = "sort-menu flex">
+                            <button class = "sort-option book selected">Name</button>
+                            <button class = "sort-option book">Author</button>
+                            <button class = "sort-option book">Quantity</button>
+                        </div>
+                    </div>
+                    <div class = "obj-menu flex">
+                        <button id = "book-swipe-left" class = "swipe"></button>
+                        <div class = "book-menu flex">
+                        </div>
+                        <button id = "book-swipe-right" class = "swipe"></button>
+                    </div>
+                    <button class = "add-btn" id = "add-book">
+                        <span class="btn-border-glow" id="btn-border-glow-book"></span>
+                        <span class = "btn-text">Add new</span>
+                    </button>
+                </div>
+            </section>
+            <section>
+                <div id = "section-3-wrap">
+                    <div class="crystals">
+                        <img src="./images/Group 37 (2).png" id = "section-3-crystal-bottom">
+                        <img src="./images/Group 37(3).png" id = "section-3-crystal-top-r">
+                        <img src="./images/Group 37 (1).png" id = "section-3-crystal-top-l">
+                    </div>
+                    <h2 class = "sectoin-title">USER CONTROL</h2>
+                    <div class = "filtr flex">
+                        <input type = "text" placeholder = "Search" id = "user-search" class = "search">
+                        <div class = "sort-menu">
+                            <button class = "sort-option user selected">Name</button>
+                            <button class = "sort-option user">Email</button>
+                        </div>
+                    </div>
+                    <div class = "obj-menu flex">
+                        <button id = "user-swipe-left" class = "swipe"></button>
+                        <div class="user-carousel-wrapper">
+                            <div class = "user-menu grid">
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                                <div class = "user-el flex" id = "book-el-1">
+                                    <p id = "name-user-1">Name</p>
+                                    <p id = "author-user-1">Email</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button id = "user-swipe-right" class = "swipe"></button>
+                    </div>
+                    <button class = "add-btn" id = "add-user">
+                        <span class="btn-border-glow" id="btn-border-glow-user"></span>
+                        <span class = "btn-text">Add new</span>
+                    </button>
+                </div>
+            </section>
+            <section>
+                <div id = "section-4-wrap">
+                    <h2 class = "sectoin-title">RENTAL TERMINAL</h2>
+                    <div class = "section-4-content flex">
+                        <div class="status-terminal">
+                            <h3 class = "sect-5-pretitle">STATUS TERMINAL</h3>
+                        </div>
+                        <div class="rental-content flex">
+                            <div class="rental-input-sect flex">
+                                <span class = "input-sectoin flex">
+                                    Book name
+                                    <input type = "text" class = "rental-input" id = "rental-input-name" placeholder="Search">
+                                </span>
+                                <span class = "input-sectoin flex">
+                                    User Email
+                                    <input type = "text" class = "rental-input" id = "rental-input-email" placeholder="Search">
+                                </span>
+                                <span class = "input-sectoin flex">
+                                    Due date
+                                    <input type = "date" class = "rental-input" id = "rental-input-date" placeholder="Search">
+                                </span>
+                            </div>
+                            <button id = "rental-btn"><span>CONFIRM RENTAL</span></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div id = "section-5-wrap">
+                    <h2 class = "sectoin-title">SYSTEM STATISTIC</h2>
+                    <div class = "statistic flex">
+                        <div class="statistic-section flex">
+                            <h3 class = "sect-5-pretitle">TOP_5_MOST_RAMTED_BOOKS</h3>
+                            <div class="stat-collumn flex" id = "stat-collumn-book">
+                                <div class = "graduated flex">
+                                    <p class = "score"><span>100 rents</span></p>
+                                    <p>Book name</p>
+                                    <div class = "progress flex">
+                                        <div class = "full-progress"><div class="progress-bar"></div></div>
+                                        <p class="percents">100%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="statistic-section flex">
+                            <h3 class = "sect-5-pretitle">TOP_5_ACTIVE USERS</h3>
+                            <div class="stat-collumn flex" id = "stat-collumn-user">
+                                <div class = "graduated flex">
+                                    <p class = "score"><span>100 rents</span></p>
+                                    <p>Book name</p>
+                                    <div class = "progress flex">
+                                        <div class = "full-progress"><div class="progress-bar"></div></div>
+                                        <p class="percents">100%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div id="section-6-wrap">
+                    <h2 class = "sectoin-title">ORDER SYSTEM</h2>
+                    <div class = "filtr flex">
+                        <div class = "sort-menu flex">
+                            <button class = "sort-option order selected">Email</button>
+                            <button class = "sort-option order">Name</button>
+                            <button class = "sort-option order">Quantity</button>
+                            <button class = "sort-option order">Due_date</button>
+                        </div>
+                    </div>
+                    <div class="order-menu flex">
+                        <div class = "order-el flex">
+                            <div class = "inf-order-box">
+                                <p>Email</p>
+                                <p>Name</p>
+                                <p>Due_date</p>
+                                <p>Quantity</p>
+                            </div>
+                            <div class = "prove-choice flex">
+                                <button class = "approve-order">✓</button>
+                                <button class = "not-approve-order">X</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class = "container">
+            <div class="footer-wrap flex">
+                <h2 class = "sectoin-title">COMING SOON</h2>
+            </div>
+        </div>
+    </footer>
+
+    <script src = "js/app.js"></script>
+</body>
+</html>

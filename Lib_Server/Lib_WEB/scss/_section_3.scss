@@ -1,0 +1,124 @@
+#section-3-wrap{
+    height: 120vh;
+    box-sizing: border-box;
+    position: relative;
+    h2{
+        color: var(--main);
+        text-shadow: 0 0 10px var(--main);
+    }
+}
+.filtr{
+    flex-direction: column;
+    gap:42px;
+    margin-top: 22px;
+    margin-left: 165px;
+}
+.sort-menu{
+    gap:10px;
+}
+#user-search{
+    background-color: var(--main);
+    color: var(--second);
+    transition: all 0.3s ease;
+    &:focus {
+        outline: none;
+        box-shadow: 0 0 10px var(--main),0 0 20px var(--main); 
+    }
+}
+#user-search::placeholder{
+    color: var(--second);
+}
+#user-swipe-left{
+    background-image: var(--book-swipe-left-main);
+}
+#user-swipe-right{
+    background-image: var(--book-swipe-right-main);
+}
+.user-carousel-wrapper{
+    width: 1215px;
+    height: 330px;
+    overflow: hidden;
+    position: relative;
+}
+.user-menu{
+    grid-auto-flow: column;
+    align-content: end;
+    justify-items: center;
+    grid-template-columns: repeat(4, 267px);
+    grid-template-rows: repeat(5, 55px);
+    row-gap: 10px;
+    column-gap: 40px;
+    width: max-content;
+    height: 330px;
+    padding-left: 10px;
+
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform;
+
+    &.move-right {
+        transform: translateX(-309px);
+    }
+
+    &.move-left {
+        transform: translateX(309px);
+    }
+}
+.user-el{
+    width: 267px;
+    height: 90%;
+    position: relative;
+    flex-direction: column;
+    padding: 5px;
+    gap: 5px;
+    font-family: "Anta", sans-serif;
+    background-color: var(--main);
+    color: var(--second);
+    transition: all 0.3s ease;
+    p{
+        transition: all 0.3s ease;
+    }
+    &:hover {
+        box-shadow: 0 0 7px var(--main),0 0 7px var(--main); 
+        p{
+            text-shadow: 0 0 9px var(--second); 
+            font-weight: 500;
+        }
+    }
+
+
+}
+#add-user{
+    margin-top: 50px;
+    margin-left: 75vw;
+    color: var(--main);
+    &::before {
+        top: 0;
+        left: 0;
+        border-top-color: var(--main);
+        border-left-color: var(--main);
+    }
+
+    &::after {
+        bottom: 0;
+        right: 0;
+        border-bottom-color: var(--main);
+        border-right-color: var(--main);
+    }
+    #btn-border-glow-user{
+        border: 2px solid var(--main); 
+    }
+}
+
+#section-3-crystal-bottom{
+    position: absolute;
+    bottom: 0;
+}
+#section-3-crystal-top-r{
+    position: absolute;
+    right: 0;
+
+}
+#section-3-crystal-top-l{
+    position: absolute;
+    right: 43vw;
+}

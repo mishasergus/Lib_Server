@@ -1,0 +1,30 @@
+#section-1-wrap{
+    height: 80vh;
+    p{
+        position: absolute;
+        margin-top: 402px;
+        margin-left: 615px;
+        font-family: "Anta", sans-serif;
+        font-size: 20px;
+        color: var(--main);
+
+        text-shadow: 0 0 10px var(--main);
+    }
+    h1{
+        position: absolute;
+        margin-top: 31px;
+        margin-left: 121px;  
+        font-size: 73px;
+        color: var(--main);  
+
+        text-shadow: 0 0 10px var(--main);   
+    }
+}
+#section-1-crystal-bottom{
+    position: absolute;
+    bottom: 0;
+}
+#section-1-crystal-top{
+    position: absolute;
+    right: 0;
+}
